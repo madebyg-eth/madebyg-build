@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1200" preserveAspectRatio="xMidYMid slice">
+<defs><radialGradient id="g0-form"><stop offset="0%" stop-color="#FF5CA8" stop-opacity="0.95"/><stop offset="100%" stop-color="#FF5CA8" stop-opacity="0"/></radialGradient><radialGradient id="g1-form"><stop offset="0%" stop-color="#FF9D5C" stop-opacity="0.8"/><stop offset="100%" stop-color="#FF9D5C" stop-opacity="0"/></radialGradient><radialGradient id="g2-form"><stop offset="0%" stop-color="#7B5CFF" stop-opacity="0.75"/><stop offset="100%" stop-color="#7B5CFF" stop-opacity="0"/></radialGradient><radialGradient id="g3-form"><stop offset="0%" stop-color="#581B3C" stop-opacity="0.9"/><stop offset="100%" stop-color="#581B3C" stop-opacity="0"/></radialGradient><radialGradient id="g4-form"><stop offset="0%" stop-color="#FF9D5C" stop-opacity="0.5"/><stop offset="100%" stop-color="#FF9D5C" stop-opacity="0"/></radialGradient>
+<filter id="grain-form"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.05 0"/>
+<feComposite operator="over" in2="SourceGraphic"/></filter>
+<filter id="blur-form" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="90"/></filter>
+</defs>
+<rect width="1440" height="1200" fill="#0B0B0D"/>
+<g filter="url(#blur-form)"><circle cx="749" cy="794" r="620" fill="url(#g0-form)" /><circle cx="272" cy="269" r="480" fill="url(#g1-form)" /><circle cx="1174" cy="209" r="520" fill="url(#g2-form)" /><circle cx="322" cy="1031" r="560" fill="url(#g3-form)" /><circle cx="1087" cy="897" r="460" fill="url(#g4-form)" /></g>
+<rect width="1440" height="1200" fill="transparent" filter="url(#grain-form)" opacity="0.5"/>
+</svg>

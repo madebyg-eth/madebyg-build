@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1200" preserveAspectRatio="xMidYMid slice">
+<defs><radialGradient id="g0-mono"><stop offset="0%" stop-color="#B8B8C4" stop-opacity="0.95"/><stop offset="100%" stop-color="#B8B8C4" stop-opacity="0"/></radialGradient><radialGradient id="g1-mono"><stop offset="0%" stop-color="#6E6E80" stop-opacity="0.8"/><stop offset="100%" stop-color="#6E6E80" stop-opacity="0"/></radialGradient><radialGradient id="g2-mono"><stop offset="0%" stop-color="#E8E6E0" stop-opacity="0.75"/><stop offset="100%" stop-color="#E8E6E0" stop-opacity="0"/></radialGradient><radialGradient id="g3-mono"><stop offset="0%" stop-color="#2A2A33" stop-opacity="0.9"/><stop offset="100%" stop-color="#2A2A33" stop-opacity="0"/></radialGradient><radialGradient id="g4-mono"><stop offset="0%" stop-color="#6E6E80" stop-opacity="0.5"/><stop offset="100%" stop-color="#6E6E80" stop-opacity="0"/></radialGradient>
+<filter id="grain-mono"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.05 0"/>
+<feComposite operator="over" in2="SourceGraphic"/></filter>
+<filter id="blur-mono" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="90"/></filter>
+</defs>
+<rect width="1440" height="1200" fill="#0B0B0D"/>
+<g filter="url(#blur-mono)"><circle cx="674" cy="887" r="620" fill="url(#g0-mono)" /><circle cx="76" cy="278" r="480" fill="url(#g1-mono)" /><circle cx="1150" cy="346" r="520" fill="url(#g2-mono)" /><circle cx="378" cy="1063" r="560" fill="url(#g3-mono)" /><circle cx="1188" cy="1054" r="460" fill="url(#g4-mono)" /></g>
+<rect width="1440" height="1200" fill="transparent" filter="url(#grain-mono)" opacity="0.5"/>
+</svg>
